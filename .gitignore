@@ -10,6 +10,7 @@ build/
 *.obj
 *.exe
 a.out
+*.dSYM/
 
 # macOS 文件
 .DS_Store
