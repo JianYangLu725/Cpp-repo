@@ -6,3 +6,5 @@ add_executable(vector vector/main.cpp
         vector/main.cpp)
 add_executable(string string/main.cpp
         string/main.cpp)
+add_executable(deque deque/main.cpp
+        deque/main.cpp)
