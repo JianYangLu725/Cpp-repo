@@ -8,3 +8,9 @@ add_executable(string string/main.cpp
         string/main.cpp)
 add_executable(deque deque/main.cpp
         deque/main.cpp)
+add_executable(stack stack/main.cpp
+        stack/main.cpp)
+add_executable(queue queue/main.cpp
+        queue/main.cpp)
+add_executable(list list/main.cpp
+        list/main.cpp)
