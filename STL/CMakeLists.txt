@@ -14,3 +14,8 @@ add_executable(queue queue/main.cpp
         queue/main.cpp)
 add_executable(list list/main.cpp
         list/main.cpp)
+add_executable(priority_queue priority_queue/main.cpp
+        priority_queue/main.cpp
+)
+add_executable(set setAndmultiset/main.cpp
+        setAndmultiset/main.cpp)
