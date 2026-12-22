@@ -19,3 +19,5 @@ add_executable(priority_queue priority_queue/main.cpp
 )
 add_executable(set setAndmultiset/main.cpp
         setAndmultiset/main.cpp)
+add_executable(map mapAndmultimap/main.cpp
+        mapAndmultimap/main.cpp)
