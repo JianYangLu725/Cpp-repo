@@ -21,3 +21,9 @@ add_executable(set setAndmultiset/main.cpp
         setAndmultiset/main.cpp)
 add_executable(map mapAndmultimap/main.cpp
         mapAndmultimap/main.cpp)
+add_executable(unordered unordered/main.cpp
+        unordered/main.cpp)
+add_executable(array array/main.cpp
+        array/main.cpp)
+add_executable(forward_list forward_list/main.cpp
+        forward_list/main.cpp)
