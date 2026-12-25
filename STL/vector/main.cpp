@@ -118,6 +118,7 @@ int main() {
     //reserve()
     //vector<int> v = {1001,2,3,4,5};
     v.reserve(100);
+   
     cout<<v.capacity()<<endl;
     //v.resize(2);
     //printVec(v);
